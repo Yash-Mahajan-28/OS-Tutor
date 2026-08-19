@@ -1,0 +1,286 @@
+{
+  "topics": [
+    {
+      "topic": "process",
+      "name": "Process",
+      "keywords": [
+        "process",
+        "processes",
+        "pcb",
+        "process control block"
+      ],
+      "responses": {
+        "definition": {
+          "topic": "Process",
+          "definition": "A process is a program in execution. It has its own execution state, memory information, and resources."
+        },
+        "algorithm": {
+          "topic": "Process",
+          "algorithm": "Process creation generally involves creating a Process Control Block, allocating required resources, loading the program, and placing the process into the appropriate scheduling queue."
+        },
+        "complexity": {
+          "topic": "Process",
+          "complexity": "Process creation does not have one fixed Big-O complexity because its cost depends on operating-system implementation and resource allocation."
+        },
+        "example": {
+          "topic": "Process",
+          "example": "When you open a text editor, the operating system creates a process for the text editor program."
+        },
+        "comparison": {
+          "topic": "Process",
+          "comparison": "A process is an independent execution unit, while a thread is a smaller execution unit that normally shares resources within a process."
+        },
+        "code": {
+          "topic": "Process",
+          "code": "Process-related operations are normally performed through operating-system system calls rather than ordinary application code."
+        },
+        "debugging": {
+          "topic": "Process",
+          "debugging": "For process-related debugging, first identify the process state, resources held, resources requested, and scheduling state."
+        },
+        "general": {
+          "topic": "Process",
+          "definition": "A process is a program in execution. It has its own execution state, memory information, and resources.",
+          "example": "When you open a text editor, the operating system creates a process for the text editor program."
+        }
+      }
+    },
+
+    {
+      "topic": "thread",
+      "name": "Thread",
+      "keywords": [
+        "thread",
+        "threads",
+        "multithreading",
+        "multi threading"
+      ],
+      "responses": {
+        "definition": {
+          "topic": "Thread",
+          "definition": "A thread is the smallest unit of CPU execution within a process. Threads belonging to the same process share resources while maintaining their own execution state."
+        },
+        "algorithm": {
+          "topic": "Thread",
+          "algorithm": "Thread creation generally involves allocating thread-specific control information, assigning execution resources, and placing the thread into a runnable state."
+        },
+        "complexity": {
+          "topic": "Thread",
+          "complexity": "Thread creation and context-switching costs depend on the operating-system implementation and scheduling mechanism."
+        },
+        "example": {
+          "topic": "Thread",
+          "example": "A web browser can use separate threads for handling user input, rendering, and background operations."
+        },
+        "comparison": {
+          "topic": "Thread",
+          "comparison": "Processes generally have separate address spaces, while threads within the same process share the process address space."
+        },
+        "code": {
+          "topic": "Thread",
+          "code": "In programming languages that support threading, a thread can be created using the language's threading API."
+        },
+        "debugging": {
+          "topic": "Thread",
+          "debugging": "For thread-related debugging, inspect thread states, synchronization points, shared resources, and possible race conditions."
+        },
+        "general": {
+          "topic": "Thread",
+          "definition": "A thread is the smallest unit of CPU execution within a process.",
+          "example": "A web browser can use separate threads for handling user input, rendering, and background operations."
+        }
+      }
+    },
+
+    {
+      "topic": "cpu_scheduling",
+      "name": "CPU Scheduling",
+      "keywords": [
+        "cpu scheduling",
+        "process scheduling",
+        "fcfs",
+        "first come first serve",
+        "sjf",
+        "shortest job first",
+        "round robin",
+        "priority scheduling"
+      ],
+      "responses": {
+        "definition": {
+          "topic": "CPU Scheduling",
+          "definition": "CPU scheduling is the operating-system mechanism used to select a process from the ready queue for execution."
+        },
+        "algorithm": {
+          "topic": "CPU Scheduling",
+          "algorithm": "Common CPU scheduling algorithms include FCFS, SJF, Priority Scheduling, and Round Robin. Each algorithm uses a different rule to select the next process."
+        },
+        "complexity": {
+          "topic": "CPU Scheduling",
+          "complexity": "The computational complexity depends on the scheduling algorithm and the data structure used to maintain the ready queue."
+        },
+        "example": {
+          "topic": "CPU Scheduling",
+          "example": "Round Robin assigns each process a fixed time quantum and moves a process back into the ready queue when its quantum expires."
+        },
+        "comparison": {
+          "topic": "CPU Scheduling",
+          "comparison": "FCFS schedules processes in arrival order, SJF selects the process with the shortest expected CPU burst, and Round Robin gives each process a time slice."
+        },
+        "code": {
+          "topic": "CPU Scheduling",
+          "code": "A scheduling simulator can maintain a ready queue and repeatedly select processes according to the chosen scheduling policy."
+        },
+        "debugging": {
+          "topic": "CPU Scheduling",
+          "debugging": "For scheduling-related debugging, verify arrival times, burst times, scheduling policy, time quantum, and the order in which processes enter the ready queue."
+        },
+        "general": {
+          "topic": "CPU Scheduling",
+          "definition": "CPU scheduling determines which ready process should receive the CPU next.",
+          "example": "Round Robin gives each ready process a fixed time quantum."
+        }
+      }
+    },
+
+    {
+      "topic": "deadlock",
+      "name": "Deadlock",
+      "keywords": [
+        "deadlock",
+        "deadlocks",
+        "deadlock detection",
+        "deadlock prevention",
+        "deadlock avoidance"
+      ],
+      "responses": {
+        "definition": {
+          "topic": "Deadlock",
+          "definition": "A deadlock occurs when a group of processes becomes permanently blocked because each process is waiting for a resource held by another process in the group."
+        },
+        "algorithm": {
+          "topic": "Deadlock",
+          "algorithm": "Deadlock handling can involve prevention, avoidance, detection, and recovery. The Banker's algorithm is a well-known deadlock avoidance algorithm."
+        },
+        "complexity": {
+          "topic": "Deadlock",
+          "complexity": "The complexity depends on the number of processes, resources, and the particular deadlock-handling algorithm used."
+        },
+        "example": {
+          "topic": "Deadlock",
+          "example": "If Process P1 holds Resource R1 and waits for R2, while P2 holds R2 and waits for R1, neither process can continue."
+        },
+        "comparison": {
+          "topic": "Deadlock",
+          "comparison": "Deadlock prevention attempts to ensure that at least one necessary deadlock condition cannot occur, while deadlock avoidance evaluates whether granting a resource request keeps the system safe."
+        },
+        "code": {
+          "topic": "Deadlock",
+          "code": "A deadlock simulation can represent processes and resources and check whether resource-allocation conditions can lead to a deadlock."
+        },
+        "debugging": {
+          "topic": "Deadlock",
+          "debugging": "For deadlock debugging, inspect resource ownership, waiting relationships, and whether processes form a circular wait."
+        },
+        "general": {
+          "topic": "Deadlock",
+          "definition": "Deadlock is a state where processes wait indefinitely for resources held by one another.",
+          "example": "P1 waiting for a resource held by P2 while P2 waits for a resource held by P1 is a deadlock scenario."
+        }
+      }
+    },
+
+    {
+      "topic": "paging",
+      "name": "Paging",
+      "keywords": [
+        "paging",
+        "page",
+        "pages",
+        "page table",
+        "page fault"
+      ],
+      "responses": {
+        "definition": {
+          "topic": "Paging",
+          "definition": "Paging is a memory-management technique in which a process's logical address space is divided into pages and physical memory is divided into frames of the same size."
+        },
+        "algorithm": {
+          "topic": "Paging",
+          "algorithm": "A logical address is divided into a page number and offset. The page number is used to locate the corresponding frame through the page table, and the offset identifies the exact location within that frame."
+        },
+        "complexity": {
+          "topic": "Paging",
+          "complexity": "A basic page-table lookup is constant-time with direct access, although actual memory-access cost can depend on mechanisms such as the Translation Lookaside Buffer."
+        },
+        "example": {
+          "topic": "Paging",
+          "example": "If logical page 3 is mapped to physical frame 7, an address referring to page 3 uses frame 7 with the same offset."
+        },
+        "comparison": {
+          "topic": "Paging",
+          "comparison": "Paging uses fixed-size blocks, whereas segmentation uses variable-sized logical segments."
+        },
+        "code": {
+          "topic": "Paging",
+          "code": "A paging simulator can divide logical addresses into page numbers and offsets and use a page table to determine the corresponding frame."
+        },
+        "debugging": {
+          "topic": "Paging",
+          "debugging": "For paging-related debugging, verify page size, page number, offset, page-table mapping, and page-fault handling."
+        },
+        "general": {
+          "topic": "Paging",
+          "definition": "Paging divides logical memory into fixed-size pages and physical memory into fixed-size frames.",
+          "example": "A page table maps logical pages to physical frames."
+        }
+      }
+    },
+
+    {
+      "topic": "semaphore",
+      "name": "Semaphore",
+      "keywords": [
+        "semaphore",
+        "semaphores",
+        "binary semaphore",
+        "counting semaphore",
+        "wait signal"
+      ],
+      "responses": {
+        "definition": {
+          "topic": "Semaphore",
+          "definition": "A semaphore is a synchronization variable manipulated through atomic operations commonly known as wait and signal."
+        },
+        "algorithm": {
+          "topic": "Semaphore",
+          "algorithm": "The wait operation decreases the semaphore value and may block a process when the resource is unavailable. The signal operation increases the value and may wake a waiting process."
+        },
+        "complexity": {
+          "topic": "Semaphore",
+          "complexity": "The complexity of semaphore operations depends on the operating-system implementation, but the operations must be atomic."
+        },
+        "example": {
+          "topic": "Semaphore",
+          "example": "A counting semaphore initialized to 3 can represent three available instances of a resource."
+        },
+        "comparison": {
+          "topic": "Semaphore",
+          "comparison": "A binary semaphore generally represents a two-state synchronization resource, while a counting semaphore can represent multiple available instances."
+        },
+        "code": {
+          "topic": "Semaphore",
+          "code": "A semaphore can be used around a critical section so that concurrent execution is controlled through wait and signal operations."
+        },
+        "debugging": {
+          "topic": "Semaphore",
+          "debugging": "For semaphore debugging, inspect the initial semaphore value, wait operations, signal operations, and the processes or threads waiting for the resource."
+        },
+        "general": {
+          "topic": "Semaphore",
+          "definition": "A semaphore is a synchronization mechanism used to control access to shared resources.",
+          "example": "A counting semaphore initialized to 3 can represent three available resource instances."
+        }
+      }
+    }
+  ]
+}
